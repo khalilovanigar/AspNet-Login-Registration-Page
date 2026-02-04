@@ -1,0 +1,22 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Login & Register</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+
+<header>
+    <h3>Auth System</h3>
+    <nav>
+        <a asp-controller="Account" asp-action="Register">Register</a>
+        <a asp-controller="Account" asp-action="Login">Login</a>
+    </nav>
+</header>
+
+@RenderBody()
+
+@RenderSection("Scripts", false)
+
+</body>
+</html>

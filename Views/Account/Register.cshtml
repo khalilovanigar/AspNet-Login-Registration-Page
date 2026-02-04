@@ -1,0 +1,44 @@
+@model LoginAndRegister.Models.ViewModels.RegisterVM
+
+<div class="auth-container">
+    <h2>Register</h2>
+
+    <form method="post">
+
+        <div class="form-group">
+            <label>Ad</label>
+            <input asp-for="Name" />
+            <span asp-validation-for="Name"></span>
+        </div>
+
+        <div class="form-group">
+            <label>Soyad</label>
+            <input asp-for="Surname" />
+            <span asp-validation-for="Surname"></span>
+        </div>
+
+        <div class="form-group">
+            <label>Email</label>
+            <input asp-for="Email" />
+            <span asp-validation-for="Email"></span>
+        </div>
+
+        <div class="form-group">
+            <label>Sifre</label>
+            <input asp-for="Password" type="password" />
+            <span asp-validation-for="Password"></span>
+        </div>
+
+        <div class="form-group">
+            <label>Tekrar Sifre</label>
+            <input asp-for="ConfirmPassword" type="password" />
+            <span asp-validation-for="ConfirmPassword"></span>
+        </div>
+
+        <button class="btn-submit">Register</button>
+    </form>
+</div>
+
+@section Scripts{
+    <partial name="_ValidationScriptsPartial" />
+}
